@@ -13,27 +13,27 @@
   },
   {
     "indice": 3,
-    "titulo": "The Survivalists",
-    "precio": "2.49",
-    "link": "https://itad.link/018d9386-d852-72ee-a736-de038611b3cc/"
-  },
-  {
-    "indice": 4,
     "titulo": "Detroit: Become Human",
     "precio": "3.99",
     "link": "https://itad.link/018d9386-4c18-72a7-9563-451720e3db6d/"
   },
   {
+    "indice": 4,
+    "titulo": "Hogwarts Legacy",
+    "precio": "5.99",
+    "link": "https://itad.link/018d9386-759b-72ad-8ee0-19721c55aac3/"
+  },
+  {
     "indice": 5,
-    "titulo": "Disco Elysium - The Final Cut",
-    "precio": "3.99",
-    "link": "https://itad.link/018d9386-4e5d-715f-a47b-1577914ee0ae/"
+    "titulo": "The Survivalists",
+    "precio": "2.49",
+    "link": "https://itad.link/018d9386-d852-72ee-a736-de038611b3cc/"
   },
   {
     "indice": 6,
-    "titulo": "Anna's Quest",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-21b4-71af-97ac-5bf9c5f91745/"
+    "titulo": "Disco Elysium - The Final Cut",
+    "precio": "3.99",
+    "link": "https://itad.link/018d9386-4e5d-715f-a47b-1577914ee0ae/"
   },
   {
     "indice": 7,
@@ -49,81 +49,81 @@
   },
   {
     "indice": 9,
-    "titulo": "Breathedge",
-    "precio": "2.49",
-    "link": "https://itad.link/018d9386-36ba-70fd-a560-53df9b601022/"
+    "titulo": "Anna's Quest",
+    "precio": "1.99",
+    "link": "https://itad.link/018d9386-21b4-71af-97ac-5bf9c5f91745/"
   },
   {
     "indice": 10,
-    "titulo": "Dying Light 2 Stay Human - Reloaded Edition",
-    "precio": "5.99",
-    "link": "https://itad.link/018d9386-54fb-7132-b28c-2ee370809ef0/"
-  },
-  {
-    "indice": 11,
     "titulo": "Scorn",
     "precio": "3.99",
     "link": "https://itad.link/018d9386-c27b-7348-bfc3-857d2602bb4a/"
   },
   {
+    "indice": 11,
+    "titulo": "The Thaumaturge",
+    "precio": "3.49",
+    "link": "https://itad.link/018e0aad-9733-70be-bc62-34dffb03d3d1/"
+  },
+  {
     "indice": 12,
-    "titulo": "Hogwarts Legacy",
-    "precio": "5.99",
-    "link": "https://itad.link/018d9386-759b-72ad-8ee0-19721c55aac3/"
+    "titulo": "Sniper Elite 5",
+    "precio": "4.99",
+    "link": "https://itad.link/018d9386-cb49-719c-8e1e-022c67c43450/"
   },
   {
     "indice": 13,
-    "titulo": "Dead Space (2023)",
-    "precio": "5.99",
-    "link": "https://itad.link/018d9386-4a2a-7092-ba44-845a67389e16/"
+    "titulo": "Frostpunk",
+    "precio": "2.99",
+    "link": "https://itad.link/018d9386-68bb-7338-9df4-7503cdad65b1/"
   },
   {
     "indice": 14,
-    "titulo": "The Walking Dead",
-    "precio": "1.49",
-    "link": "https://itad.link/018d9386-f190-72c7-b4b2-de16b49a744e/"
+    "titulo": "Dying Light 2 Stay Human - Reloaded Edition",
+    "precio": "5.99",
+    "link": "https://itad.link/018d9386-54fb-7132-b28c-2ee370809ef0/"
   },
   {
     "indice": 15,
-    "titulo": "Against the Storm",
-    "precio": "2.99",
-    "link": "https://itad.link/018d9386-171b-71b4-a5ac-f5478a5b8b6a/"
+    "titulo": "Beyond Two Souls",
+    "precio": "0.99",
+    "link": "https://itad.link/018d9386-30df-7227-9b99-153712b491f3/"
   },
   {
     "indice": 16,
+    "titulo": "Tainted Grail: Conquest",
+    "precio": "1.99",
+    "link": "https://itad.link/018d9386-daa7-708e-9c74-238c648e930f/"
+  },
+  {
+    "indice": 17,
     "titulo": "Sid Meier's Civilization® VI",
     "precio": "5.99",
     "link": "https://itad.link/018d9386-c7ec-733e-9a3a-4e4f04e24a47/"
   },
   {
-    "indice": 17,
-    "titulo": "MORTAL KOMBAT 11",
-    "precio": "4.99",
-    "link": "https://itad.link/018d9386-9bb5-7349-a078-05fc588be27a/"
-  },
-  {
     "indice": 18,
-    "titulo": "LEGO® Star Wars™: The Skywalker Saga",
-    "precio": "4.99",
-    "link": "https://itad.link/018d9386-8bec-728a-b0e1-9892de56f31f/"
+    "titulo": "Dead Space (2023)",
+    "precio": "5.99",
+    "link": "https://itad.link/018d9386-4a2a-7092-ba44-845a67389e16/"
   },
   {
     "indice": 19,
-    "titulo": "Back 4 Blood",
-    "precio": "5.99",
-    "link": "https://itad.link/018d9386-2c98-725b-a50b-38c488f6e0fa/"
+    "titulo": "The Walking Dead",
+    "precio": "1.49",
+    "link": "https://itad.link/018d9386-f190-72c7-b4b2-de16b49a744e/"
   },
   {
     "indice": 20,
-    "titulo": "En Garde!",
+    "titulo": "EVERSPACE™",
     "precio": "1.99",
-    "link": "https://itad.link/018d9386-5836-7206-9ea0-e2424d0d5ced/"
+    "link": "https://itad.link/018d9386-5b5b-7008-b87a-01e728911791/"
   },
   {
     "indice": 21,
-    "titulo": "Tainted Grail: Conquest",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-daa7-708e-9c74-238c648e930f/"
+    "titulo": "Against the Storm",
+    "precio": "2.99",
+    "link": "https://itad.link/018d9386-171b-71b4-a5ac-f5478a5b8b6a/"
   },
   {
     "indice": 22,
@@ -139,224 +139,224 @@
   },
   {
     "indice": 24,
-    "titulo": "Suicide Squad: Kill the Justice League",
-    "precio": "3.49",
-    "link": "https://itad.link/018d9386-d62a-720c-8011-b8729b9f023f/"
+    "titulo": "Breathedge",
+    "precio": "2.49",
+    "link": "https://itad.link/018d9386-36ba-70fd-a560-53df9b601022/"
   },
   {
     "indice": 25,
-    "titulo": "Tomb Raider Game of the Year Edition",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-e039-700d-98e6-9264c6933fbd/"
-  },
-  {
-    "indice": 26,
-    "titulo": "Yakuza Kiwami 2",
-    "precio": "1.99",
-    "link": "https://itad.link/019b0ed7-140e-70f3-8f93-5a43174d5a35/"
-  },
-  {
-    "indice": 27,
-    "titulo": "Yakuza Kiwami",
-    "precio": "1.99",
-    "link": "https://itad.link/019b0ed7-140b-728d-b247-ee673f5d9bd9/"
-  },
-  {
-    "indice": 28,
-    "titulo": "Deus Ex: Mankind Divided",
-    "precio": "2.99",
-    "link": "https://itad.link/018d9386-4c1d-7232-8cb2-214d896ea381/"
-  },
-  {
-    "indice": 29,
-    "titulo": "Blasphemous",
-    "precio": "2.49",
-    "link": "https://itad.link/018d9386-320d-713c-bedd-73ad11eed1c1/"
-  },
-  {
-    "indice": 30,
-    "titulo": "Sid Meier's Civilization V",
-    "precio": "2.99",
-    "link": "https://itad.link/018d9386-c6eb-7053-be7f-e7e57c47789c/"
-  },
-  {
-    "indice": 31,
-    "titulo": "THE HOUSE OF THE DEAD: Remake",
-    "precio": "2.49",
-    "link": "https://itad.link/018d9386-76e5-716d-b7cc-0f3ecf19ffe9/"
-  },
-  {
-    "indice": 32,
-    "titulo": "Deus Ex: Human Revolution™  Director's Cut",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-4c1b-7090-b353-d8646a4d3e38/"
-  },
-  {
-    "indice": 33,
-    "titulo": "Metro Exodus",
-    "precio": "2.99",
-    "link": "https://itad.link/018d9386-96bd-72f1-8c75-148179f27bea/"
-  },
-  {
-    "indice": 34,
-    "titulo": "Beyond Two Souls",
-    "precio": "0.99",
-    "link": "https://itad.link/018d9386-30df-7227-9b99-153712b491f3/"
-  },
-  {
-    "indice": 35,
-    "titulo": "LEGO® Harry Potter Collection",
-    "precio": "3.99",
-    "link": "https://itad.link/01926d13-5a08-737d-8d3f-2d5af51651ec/"
-  },
-  {
-    "indice": 36,
-    "titulo": "Moving Out",
-    "precio": "2.49",
-    "link": "https://itad.link/018d9386-9cd5-7049-bcc3-aa49882470ea/"
-  },
-  {
-    "indice": 37,
-    "titulo": "Middle-earth: Shadow of War",
-    "precio": "4.99",
-    "link": "https://itad.link/018d9386-9813-7155-87e2-9eb280f20762/"
-  },
-  {
-    "indice": 38,
-    "titulo": "Borderlands: The Pre-Sequel",
-    "precio": "3.99",
-    "link": "https://itad.link/018d9386-359a-731e-832a-62d8c7799907/"
-  },
-  {
-    "indice": 39,
-    "titulo": "Sundered: Eldritch Edition",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-d75f-72f7-9a1e-6fddb02894e2/"
-  },
-  {
-    "indice": 40,
-    "titulo": "DJMAX RESPECT V",
-    "precio": "4.99",
-    "link": "https://itad.link/018d9386-4f83-7232-b7a1-7034dbf01773/"
-  },
-  {
-    "indice": 41,
-    "titulo": "Remnant II",
-    "precio": "4.99",
-    "link": "https://itad.link/018d9386-b7d0-7302-9ab8-f74e2aec3c7a/"
-  },
-  {
-    "indice": 42,
-    "titulo": "Valfaris",
-    "precio": "2.49",
-    "link": "https://itad.link/018d9386-ed34-7266-9f74-6745485ad59f/"
-  },
-  {
-    "indice": 43,
-    "titulo": "Call of Juarez: Gunslinger",
-    "precio": "1.49",
-    "link": "https://itad.link/018d9386-39df-70bd-9ff0-ff244148acb1/"
-  },
-  {
-    "indice": 44,
-    "titulo": "The Knight Witch",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-8781-702f-a5b8-473000ddd706/"
-  },
-  {
-    "indice": 45,
-    "titulo": "The Escapists 2",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-5930-7095-8bdf-27557b510a7a/"
-  },
-  {
-    "indice": 46,
-    "titulo": "Escape Academy",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-5920-706e-a4c8-ebe096355dca/"
-  },
-  {
-    "indice": 47,
-    "titulo": "ASTRONEER",
-    "precio": "2.99",
-    "link": "https://itad.link/018d9386-2a8e-724b-b6ae-e2406624ccfb/"
-  },
-  {
-    "indice": 48,
-    "titulo": "Metro Last Light Redux",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-96c1-71f7-a88c-1f858dfae7de/"
-  },
-  {
-    "indice": 49,
-    "titulo": "A Plague Tale: Innocence",
-    "precio": "3.99",
-    "link": "https://itad.link/018d9386-241c-719f-aef5-9e1b1fc2cb5d/"
-  },
-  {
-    "indice": 50,
-    "titulo": "Chorus",
-    "precio": "1.24",
-    "link": "https://itad.link/018d9386-7b02-7385-8924-4c619e2ff32d/"
-  },
-  {
-    "indice": 51,
-    "titulo": "Nine Parchments",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-a2a9-7065-8488-4663bb4be03f/"
-  },
-  {
-    "indice": 52,
     "titulo": "Control Ultimate Edition",
     "precio": "3.99",
     "link": "https://itad.link/018d9386-4252-7021-8f5d-f2881cf22b54/"
   },
   {
-    "indice": 53,
-    "titulo": "Spyro™ Reignited Trilogy",
-    "precio": "3.99",
-    "link": "https://itad.link/018d9386-d12a-703e-a262-70389d5f77ad/"
-  },
-  {
-    "indice": 54,
-    "titulo": "Sniper Ghost Warrior Contracts 2",
-    "precio": "3.99",
-    "link": "https://itad.link/018d9386-cb4e-716f-8718-c585ea2a234f/"
-  },
-  {
-    "indice": 55,
-    "titulo": "Eldest Souls",
-    "precio": "1.99",
-    "link": "https://itad.link/018d9386-56eb-73bf-80fa-0fa48b0348a8/"
-  },
-  {
-    "indice": 56,
-    "titulo": "Prison Architect",
+    "indice": 26,
+    "titulo": "Killing Floor 2",
     "precio": "2.99",
-    "link": "https://itad.link/018d9386-b12f-72d9-8cd1-57e8ebab7fd7/"
+    "link": "https://itad.link/018d9386-861f-71d5-836f-0f8a8a906832/"
   },
   {
-    "indice": 57,
-    "titulo": "Ship Graveyard Simulator",
-    "precio": "1.04",
-    "link": "https://itad.link/018d9386-c588-7068-8d95-215aef2567e0/"
+    "indice": 27,
+    "titulo": "Deus Ex: Human Revolution™  Director's Cut",
+    "precio": "1.99",
+    "link": "https://itad.link/018d9386-4c1b-7090-b353-d8646a4d3e38/"
   },
   {
-    "indice": 58,
+    "indice": 28,
     "titulo": "Borderlands 3",
     "precio": "5.99",
     "link": "https://itad.link/018d9386-357e-72d3-9206-0bac6de0cd43/"
   },
   {
-    "indice": 59,
-    "titulo": "Shadow Tactics: Blades of the Shogun",
+    "indice": 29,
+    "titulo": "Suicide Squad: Kill the Justice League",
+    "precio": "3.49",
+    "link": "https://itad.link/018d9386-d62a-720c-8011-b8729b9f023f/"
+  },
+  {
+    "indice": 30,
+    "titulo": "Alan Wake",
+    "precio": "1.49",
+    "link": "https://itad.link/018d9386-1f04-7314-b1ff-798f8ee6007f/"
+  },
+  {
+    "indice": 31,
+    "titulo": "Call of Juarez: Gunslinger",
+    "precio": "1.49",
+    "link": "https://itad.link/018d9386-39df-70bd-9ff0-ff244148acb1/"
+  },
+  {
+    "indice": 32,
+    "titulo": "Borderlands: Game of the Year Enhanced",
+    "precio": "2.99",
+    "link": "https://itad.link/018d9386-344d-7243-a7b2-359c878431bf/"
+  },
+  {
+    "indice": 33,
+    "titulo": "Digimon Story Cyber Sleuth: Complete Edition",
+    "precio": "4.99",
+    "link": "https://itad.link/018d9386-4d2c-71dd-9949-aa3edaf97be0/"
+  },
+  {
+    "indice": 34,
+    "titulo": "Metro Exodus",
+    "precio": "2.99",
+    "link": "https://itad.link/018d9386-96bd-72f1-8c75-148179f27bea/"
+  },
+  {
+    "indice": 35,
+    "titulo": "LEGO® Star Wars™: The Skywalker Saga",
+    "precio": "4.99",
+    "link": "https://itad.link/018d9386-8bec-728a-b0e1-9892de56f31f/"
+  },
+  {
+    "indice": 36,
+    "titulo": "Deus Ex: Mankind Divided",
+    "precio": "2.99",
+    "link": "https://itad.link/018d9386-4c1d-7232-8cb2-214d896ea381/"
+  },
+  {
+    "indice": 37,
+    "titulo": "THE HOUSE OF THE DEAD: Remake",
+    "precio": "2.49",
+    "link": "https://itad.link/018d9386-76e5-716d-b7cc-0f3ecf19ffe9/"
+  },
+  {
+    "indice": 38,
+    "titulo": "Back 4 Blood",
+    "precio": "5.99",
+    "link": "https://itad.link/018d9386-2c98-725b-a50b-38c488f6e0fa/"
+  },
+  {
+    "indice": 39,
+    "titulo": "MORTAL KOMBAT 11",
+    "precio": "4.99",
+    "link": "https://itad.link/018d9386-9bb5-7349-a078-05fc588be27a/"
+  },
+  {
+    "indice": 40,
+    "titulo": "INDUSTRIA",
+    "precio": "1.99",
+    "link": "https://itad.link/018d9386-7e1b-7372-931f-d54f9fb2eb9c/"
+  },
+  {
+    "indice": 41,
+    "titulo": "Yakuza Kiwami",
+    "precio": "1.99",
+    "link": "https://itad.link/019b0ed7-140b-728d-b247-ee673f5d9bd9/"
+  },
+  {
+    "indice": 42,
+    "titulo": "Blasphemous",
+    "precio": "2.49",
+    "link": "https://itad.link/018d9386-320d-713c-bedd-73ad11eed1c1/"
+  },
+  {
+    "indice": 43,
+    "titulo": "Tales of Zestiria",
+    "precio": "4.99",
+    "link": "https://itad.link/018d9386-daba-71a5-aa93-4680f4bd5404/"
+  },
+  {
+    "indice": 44,
+    "titulo": "Cris Tales",
     "precio": "3.99",
-    "link": "https://itad.link/018d9386-c4b8-73ab-aa45-072759b04fcb/"
+    "link": "https://itad.link/018d9386-438f-70ec-8236-5a56341964cc/"
+  },
+  {
+    "indice": 45,
+    "titulo": "Maneater",
+    "precio": "3.99",
+    "link": "https://itad.link/018d9386-9314-7227-a965-c801d0d74ba4/"
+  },
+  {
+    "indice": 46,
+    "titulo": "Remnant II",
+    "precio": "4.99",
+    "link": "https://itad.link/018d9386-b7d0-7302-9ab8-f74e2aec3c7a/"
+  },
+  {
+    "indice": 47,
+    "titulo": "Under the Waves",
+    "precio": "1.49",
+    "link": "https://itad.link/018d9386-ec03-721e-a3fb-5f9bb14cae9a/"
+  },
+  {
+    "indice": 48,
+    "titulo": "En Garde!",
+    "precio": "1.99",
+    "link": "https://itad.link/018d9386-5836-7206-9ea0-e2424d0d5ced/"
+  },
+  {
+    "indice": 49,
+    "titulo": "Tomb Raider Game of the Year Edition",
+    "precio": "1.99",
+    "link": "https://itad.link/018d9386-e039-700d-98e6-9264c6933fbd/"
+  },
+  {
+    "indice": 50,
+    "titulo": "Yakuza Kiwami 2",
+    "precio": "1.99",
+    "link": "https://itad.link/019b0ed7-140e-70f3-8f93-5a43174d5a35/"
+  },
+  {
+    "indice": 51,
+    "titulo": "Hogwarts Legacy: Digital Deluxe Edition",
+    "precio": "6.99",
+    "link": "https://itad.link/018d9386-759b-72ad-8ee0-197241571861/"
+  },
+  {
+    "indice": 52,
+    "titulo": "Pumpkin Jack",
+    "precio": "2.09",
+    "link": "https://itad.link/018d9386-b37f-7209-a21e-4c9ad3a46c85/"
+  },
+  {
+    "indice": 53,
+    "titulo": "Middle-earth: Shadow of War",
+    "precio": "4.99",
+    "link": "https://itad.link/018d9386-9813-7155-87e2-9eb280f20762/"
+  },
+  {
+    "indice": 54,
+    "titulo": "Moonlighter",
+    "precio": "1.99",
+    "link": "https://itad.link/018d9386-9a4d-709d-b896-4d59aa2a99d4/"
+  },
+  {
+    "indice": 55,
+    "titulo": "Warhammer: Vermintide 2",
+    "precio": "2.99",
+    "link": "https://itad.link/018d9386-f28c-711b-89f2-59d1f002084a/"
+  },
+  {
+    "indice": 56,
+    "titulo": "Borderlands: The Pre-Sequel",
+    "precio": "3.99",
+    "link": "https://itad.link/018d9386-359a-731e-832a-62d8c7799907/"
+  },
+  {
+    "indice": 57,
+    "titulo": ".hack//G.U. Last Recode",
+    "precio": "4.99",
+    "link": "https://itad.link/018d9386-7129-7053-b299-95760b350da8/"
+  },
+  {
+    "indice": 58,
+    "titulo": "The Quarry",
+    "precio": "5.99",
+    "link": "https://itad.link/018d9386-b452-7234-a358-dd6c0bd8b547/"
+  },
+  {
+    "indice": 59,
+    "titulo": "Assassin's Creed Valhalla",
+    "precio": "5.99",
+    "link": "https://itad.link/018d9386-299b-72f6-9ddb-b32a75062048/"
   },
   {
     "indice": 60,
-    "titulo": "RoboCop: Rogue City",
+    "titulo": "A Plague Tale: Innocence",
     "precio": "3.99",
-    "link": "https://itad.link/018d9386-bb51-723a-aed8-38a2da3cdf98/"
+    "link": "https://itad.link/018d9386-241c-719f-aef5-9e1b1fc2cb5d/"
   }
 ]
